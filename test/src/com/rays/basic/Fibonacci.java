@@ -1,6 +1,5 @@
 package com.rays.basic;
 
-import java.util.Iterator;
 
 public class Fibonacci {
 public static void main(String[] args) {

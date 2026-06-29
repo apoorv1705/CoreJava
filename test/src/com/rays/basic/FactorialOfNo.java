@@ -2,8 +2,13 @@ package com.rays.basic;
 
 public class FactorialOfNo {
 public static void main(String[] args) {
-	int a =1234;
-	int digit = a %10;
-	reversed = digit *10
+	int a=1;
+	int no = 4;
+	
+	for (int i =no ;i>0;i-- ) {
+		a = a * i;
+}     
+	System.out.println(a);
+
 }
 }
