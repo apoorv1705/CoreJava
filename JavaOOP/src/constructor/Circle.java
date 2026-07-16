@@ -4,10 +4,15 @@ public class Circle extends Shape{
 	
 	private int radius;
 	
-	public Circle() { //same name for every constructor as of class name // only diff params
+	public Circle() { 
+		System.out.println("default constructor ");
+		
 		}
 	
+	
+	//same name for every constructor as of class name // only different parameters
 	public Circle(int radius , String color , int borderWidth) {
+		
 		this.radius = radius;
 		this.color = color;
 		this.borderWidth = borderWidth;
