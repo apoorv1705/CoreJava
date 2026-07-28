@@ -9,7 +9,7 @@ public static void main(String[] args) {
 	a.setBalance(500);
 	System.out.println("Balance : " + a.getBalance());
 	
-	a.withdraw(100);
+	a.withdraw(1000);
 }
 
 }
