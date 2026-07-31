@@ -14,8 +14,9 @@ public class Product {
 		
 	}
 	
-	@Override //over rides object class 
-	public String toString(){
+	@Override //over rides object class
+	
+	public String toString(){ //creating to string class allows us tp get values without the getter method 
 		return "product name : "+ProductName +"price : "+price + "Product Category : " +ProductCategory;
 }
 }

@@ -1,6 +1,6 @@
 package sorting;
 import java.util.ArrayList;
-import java.util.Collection;
+import java.util.Collections;
 import java.util.List;
 
 public class TestProduct {
@@ -24,6 +24,20 @@ public class TestProduct {
 		list.add(p5);
 		list.add(p6);
 		list.add(p7);
+		
+		SortByProductName byName = new SortByProductName();
+		SortByProductPrice byPrice = new SortByProductPrice();
+		
+		Collections.sort(list , byName);
+		
+		list.forEach(System.out::println);
+		
+		System.out.println("---------");
+		
+		Collections.sort(list, byPrice);
+
+		list.forEach(System.out::println);
+		
 	}
 
 }
